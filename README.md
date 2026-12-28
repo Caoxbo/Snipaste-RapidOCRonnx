@@ -1,0 +1,2 @@
+# Snipaste-RapidOCRonnx
+Snipaste的Tesseract OCR中文能力一般，但仿照其命令行参数形式直改RapidOCR（调用PP的onnx模型）样例程序提高中文识别效果。
