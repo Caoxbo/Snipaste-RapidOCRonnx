@@ -51,14 +51,16 @@ type .\images\1.jpg | RapidOcrOnnx.exe stdin stdout #可以测试从sdin读取�
 RapidOcrOnnx目录结构：</br>
 指定文件夹(如RapidOCRonnx)/</br>
         ├── /models</br>
-        ├── ch_PP-OCRv3_det_infer.onnx</br>
-        ├── ch_PP-OCRv3_rec_infer.onnx</br>
-        ├── ch_ppocr_mobile_v2.0_cls_infer.onnx</br>
+        ├── ch_PP-OCRv3_det_infer.onnx #检测模型（det）</br>
+        ├── ch_PP-OCRv3_rec_infer.onnx #识别模型（rec）</br>
+        ├── ch_ppocr_mobile_v2.0_cls_infer.onnx #检测文字是否旋转180°</br>
         └── ppocr_keys_v1.txt</br>
     ├── onnxruntime.dll</br>
     ├── onnxruntime_providers_shared.dll</br>
     ├── opencv_world481.dll</br>
     └── RapidOcrOnnx.exe （v1.2.3.1）</br>
+</br>
+
 （2）Snapaste设置：【首选项-输出-文字识别】设置页面</br>
 ①OCR 引擎：选Tesseract</br>
 ①可执行文件：在项目所在的文件夹里，找到RapidOcrOnnx.exe</br>
@@ -71,8 +73,12 @@ RapidOcrOnnx目录结构：</br>
 </br>
 </br>
 
+
+
 ### ⚖️ 许可证
 
 RapidOCR 源代码版权归 RapidOCR 作者所有，采用 Apache License 2.0（[`pyproject.toml`](pyproject.toml) 与 [`python/pyproject.toml`](python/pyproject.toml) 中的 `license = "Apache-2.0"`）。许可文本见 [apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0)。
 
-OCR 模型文件衍生自官方 PaddleOCR 模型。上游权重的版权归百度及/或相应的 PaddleOCR 权利人所有。这些上游模型以 Apache License 2.0 分发。本项目不主张对上游权重的所有权。
+OCR 模型文件衍生自官方 PaddleOCR 模型。上游权重的版权归百度及/或相应的 PaddleOCR 权利人所有。
+
+The applicable upstream models are distributed under the Apache License, Version 2.0. Converted model artifacts, including ONNX representations produced by RapidOCR, are redistributed under the same license terms. RapidOCRonnx does not claim ownership of the upstream model weights. 
