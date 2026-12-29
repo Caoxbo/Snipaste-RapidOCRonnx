@@ -50,7 +50,7 @@ type .\images\1.jpg | RapidOcrOnnx.exe stdin stdout #可以测试从sdin读取�
 （1）下载解压本项目到指定文件夹；</br>
 RapidOcrOnnx目录结构：</br>
 指定文件夹(如RapidOCRonnx)/</br>
-    ├── /models</br>
+        ├── /models</br>
         ├── ch_PP-OCRv3_det_infer.onnx</br>
         ├── ch_PP-OCRv3_rec_infer.onnx</br>
         ├── ch_ppocr_mobile_v2.0_cls_infer.onnx</br>
