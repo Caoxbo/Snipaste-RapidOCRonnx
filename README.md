@@ -67,3 +67,10 @@ RapidOcrOnnx目录结构：</br>
 齐活儿！</br>
 </br>
 祝：使用愉快！<strong style="color: blue;">星辰大海！</strong>
+
+
+### ⚖️ 许可证
+
+RapidOCR 源代码版权归 RapidOCR 作者所有，采用 Apache License 2.0（[`pyproject.toml`](pyproject.toml) 与 [`python/pyproject.toml`](python/pyproject.toml) 中的 `license = "Apache-2.0"`）。许可文本见 [apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0)。
+
+OCR 模型文件衍生自官方 PaddleOCR 模型。上游权重的版权归百度及/或相应的 PaddleOCR 权利人所有。这些上游模型以 Apache License 2.0 分发。RapidOCR 不主张对上游权重的所有权。
