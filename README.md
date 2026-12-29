@@ -66,4 +66,4 @@ RapidOcrOnnx目录结构：</br>
 ④预览（类似）：xx/RapidOCRonnx/RapidOcrOnnx.exe stdin stdout --models "xx\RapidOCRonnx\models"</br>
 齐活儿！</br>
 </br>
-祝：使用愉快！<span style="color: #0088FF;">**星辰大海！**</span></br>
+祝：$${\color{red}使用愉快！}$$$${\color{blue}\textbf{星辰大海！}}$$
