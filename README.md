@@ -32,38 +32,38 @@ RapidOcrOnnx/models</br>
 为 --cls 参数设置默认值为"ch_ppocr_mobile_v2.0_cls_infer.onnx"；</br>
 为 --rec 参数设置默认值为"ch_PP-OCRv3_rec_infer.onnx"；</br>
 为 --keys 参数设置默认值为"ppocr_keys_v1.txt"；</br>
-
-案例程序接受命令行：
-RapidOcrOnnx.exe sdin sdout [其他用户参数]
-sdin:标准输入数据流（图片的二进制数据），或着带路径的文件名；
-sdout:标准输出（屏幕），只输出识别到的文字（案例程序原本会输出文字坐标等详细信息）；
-
-【本项目用法】
-RapidOcrOnnx.exe .\images\1.jpg stdout  #读取图片，输出文字
-RapidOcrOnnx.exe .\images\1.jpg  #省略sdout。读取图片，输出文字坐标等详细信息（案例程序的默认输出模式）
-RapidOcrOnnx.exe stdin stdout  #读取数据流，输出文字
-
-补充：Windows下CMD进行测试从标准数据流读入
-type .\images\1.jpg | RapidOcrOnnx.exe stdin stdout #可以测试从sdin读取信息
-
-【Snipaste中用法】
-（1）下载解压本项目到指定文件夹；
-RapidOcrOnnx目录结构：
-指定文件夹(如RapidOCRonnx)/
-    ├── /models
-        ├── ch_PP-OCRv3_det_infer.onnx
-        ├── ch_PP-OCRv3_rec_infer.onnx
-        ├── ch_ppocr_mobile_v2.0_cls_infer.onnx
-        └── ppocr_keys_v1.txt
-    ├── onnxruntime.dll
-    ├── onnxruntime_providers_shared.dll
-    ├── opencv_world481.dll
-    └── RapidOcrOnnx.exe （v1.2.3.1）
-（2）Snapaste设置：【首选项-输出-文字识别】设置页面
-①OCR 引擎：选Tesseract
-①可执行文件：在项目所在的文件夹里，找到RapidOcrOnnx.exe
-③参数（非常重要！建议只按实际改xx）：--models "xx\RapidOCRonnx\models"
-④预览（类似）：xx/RapidOCRonnx/RapidOcrOnnx.exe stdin stdout --models "xx\RapidOCRonnx\models"
-齐活儿！
-
-祝：使用愉快！星辰大海！
+</br>
+案例程序接受命令行：</br>
+RapidOcrOnnx.exe sdin sdout [其他用户参数]</br>
+sdin:标准输入数据流（图片的二进制数据），或着带路径的文件名；</br>
+sdout:标准输出（屏幕），只输出识别到的文字（案例程序原本会输出文字坐标等详细信息）；</br>
+</br>
+【本项目用法】</br>
+RapidOcrOnnx.exe .\images\1.jpg stdout  #读取图片，输出文字</br>
+RapidOcrOnnx.exe .\images\1.jpg  #省略sdout。读取图片，输出文字坐标等详细信息（案例程序的默认输出模式）</br>
+RapidOcrOnnx.exe stdin stdout  #读取数据流，输出文字</br>
+</br>
+补充：Windows下CMD进行测试从标准数据流读入</br>
+type .\images\1.jpg | RapidOcrOnnx.exe stdin stdout #可以测试从sdin读取信息</br>
+</br>
+【Snipaste中用法】</br>
+（1）下载解压本项目到指定文件夹；</br>
+RapidOcrOnnx目录结构：</br>
+指定文件夹(如RapidOCRonnx)/</br>
+    ├── /models</br>
+        ├── ch_PP-OCRv3_det_infer.onnx</br>
+        ├── ch_PP-OCRv3_rec_infer.onnx</br>
+        ├── ch_ppocr_mobile_v2.0_cls_infer.onnx</br>
+        └── ppocr_keys_v1.txt</br>
+    ├── onnxruntime.dll</br>
+    ├── onnxruntime_providers_shared.dll</br>
+    ├── opencv_world481.dll</br>
+    └── RapidOcrOnnx.exe （v1.2.3.1）</br>
+（2）Snapaste设置：【首选项-输出-文字识别】设置页面</br>
+①OCR 引擎：选Tesseract</br>
+①可执行文件：在项目所在的文件夹里，找到RapidOcrOnnx.exe</br>
+③参数（非常重要！建议只按实际改xx）：--models "xx\RapidOCRonnx\models"</br>
+④预览（类似）：xx/RapidOCRonnx/RapidOcrOnnx.exe stdin stdout --models "xx\RapidOCRonnx\models"</br>
+齐活儿！</br>
+</br>
+祝：使用愉快！<span style="color: #0088FF;">**星辰大海！**</span></br>
